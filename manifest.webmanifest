@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "TCF Students Portal",
+  "short_name": "TCF Portal",
+  "description": "Attendance, results and student development for TCF College Qayumabad.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D6B3F",
+  "theme_color": "#0D6B3F",
+  "lang": "en",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
